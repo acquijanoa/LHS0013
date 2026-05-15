@@ -1,19 +1,19 @@
 %let homepath = <INSERT THE PATH TO THE ROOT FOLDER>;
-%let job = LHS000102;
+%let job = LHS001311;
 proc printto log = "&homepath./scripts/&job./&job._&sysdate..log" 
 			print = "&homepath./scripts/&job./&job._&sysdate..lst" new;
 run; 
 
 /*
-	Program name: LHS000102.sas	
+	Program name: LHS001311.sas	
 
-	Description: Impute missing data in LHS000101
+	Description: Impute missing data in LHS001310 (DHS 2010 replication of LHS001302)
 
 	Version: SAS 9.4
 			
-	Input:	&homepath./data/derived/lhs000101_24aug25
+	Input:	&homepath./data/derived/lhs001310_24aug25
 
-	Output: &homepath./data/derived/lhs000102_24aug25
+	Output: &homepath./data/derived/lhs001311_24aug25
 
 */
 libname raw "&homepath/data/raw" access=readonly;
@@ -22,7 +22,7 @@ run;
 
 * define macro variables;
 %let db_out = derv.&job._&sysdate.; 
-%let db_in = derv.lhs000101_24aug25;
+%let db_in = derv.lhs001310_24aug25;
 
 * missing data pattern ;
 proc mi data = &db_in seed = 220825 nimpute=10 out = db_out;

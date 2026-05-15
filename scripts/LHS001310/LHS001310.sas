@@ -1,21 +1,22 @@
 %let homepath = <INSERT THE PATH TO THE ROOT FOLDER>;
-%let job = LHS000101;
+%let job = LHS001310;
 proc printto log = "&homepath./scripts/&job./&job._&sysdate..log" 
 			print = "&homepath./scripts/&job./&job._&sysdate..lst" new;
 run; 
 
 /*
-	Program name: LHS000101.sas	
+	Program name: LHS001310.sas	
 
 	Description: Process children recode data and create a derv file 
-					using data from 2015 to use in the analysis
+					using DHS 2010 (replication of LHS001301 for Colombia Standard DHS 2010)
 
 	Version: SAS 9.4
 
-	Input: COKR72FL (Child recode from DHS 2015)
+	Input: COKR61FL (Child recode from DHS 2010)
 
-	Output: &homepath/data/derived/LHS000101
+	Output: &homepath/data/derived/LHS001310_<sysdate>
 
+	Note: Country-specific modules in KR (variables s*) may differ from 2015; validate against DHS 2010 documentation.
 */
 libname raw "&homepath/data/raw" access=readonly;
 libname derv "&homepath/data/derived";
@@ -23,10 +24,10 @@ run;
 
 * define macro variables;
 %let db_out = derv.&job._&sysdate.; 
-%let db_in = raw.cokr72fl;
+%let db_in = raw.cokr61fl;
 
 * processed dataset;
-data &db_out.(label = "DHS 2015 derived variables using child recode data on &sysdate.");
+data &db_out.(label = "DHS 2010 derived variables using child recode data on &sysdate.");
 	set &db_in.;
 	keep  strata psu weight doi time age_death age_month child_sex hhid status yob womenid birthid
 			mage_birth_c3 meduc_c3 ethnicity_c3 birth_weight time_months_c6 anc_quality urban bord v101

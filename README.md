@@ -2,7 +2,7 @@
 #### Author: 
 #### Date: 14may25
 
-## Project: LHS0001
+## Project: LHS0013
 
 ### Aim: Identify determinants of under-five mortality using discrete-time survival analysis with complex survey data.
 
@@ -17,14 +17,14 @@
 **Input Data**
 To run Job 01, download the DHS 2015 child recode file and place it in the root folder as follows:
 
-	LHS0001
+	LHS0013
 	|- data
 	|--- raw 
 	|---- cokr72fl
 
 #### Job 02: Multiple Imputation
 
-- Apply PROC MI to the LHS000101 dataset for handling missing data.
+- Apply PROC MI to the LHS001301 dataset for handling missing data.
 
 #### Job 03: Log-Format Dataset
 

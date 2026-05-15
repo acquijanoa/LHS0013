@@ -1,20 +1,20 @@
 %let homepath = <INSERT THE PATH TO THE ROOT FOLDER>;
-%let job = LHS000106;
+%let job = LHS001306;
 proc printto log = "&homepath./scripts/&job./&job._&sysdate..log" 
 			print = "&homepath./scripts/&job./&job._&sysdate..lst" new;
 run; 
 
 /*
-	Program name: LHS000106.sas	
+	Program name: LHS001306.sas	
 
 	Description: Generate Table 2 including univariate descriptive 
 				analysis, but with frequencies and weighted percentage.
 
 	Version: SAS 9.4
 
-	Input:  &homepath./data/derived/lhs000101_24aug25
+	Input:  &homepath./data/derived/lhs001301_24aug25
 
-	Output: &homepath/scripts/lhs000106/lhs000106_T2_24aug25.rtf
+	Output: &homepath/scripts/lhs001306/lhs001306_T2_24aug25.rtf
 
 */
 options nodate nonumber;
@@ -24,14 +24,14 @@ libname derv "&homepath/data/derived";
 libname hchstyle 'J:\hchs\sc\styledef\sty904';
 
 * Include files;
-%include "&homepath./scripts/lhs000190/lhs000190.sas";
-%include "&homepath./scripts/lhs000191/lhs00019101.sas";
+%include "&homepath./scripts/lhs001390/lhs001390.sas";
+%include "&homepath./scripts/lhs001391/lhs00139101.sas";
 
 ods escapechar "^";
 
 * define macro variables;
 %let db_out = derv.&job._&sysdate.; 
-%let db_in_15 = derv.lhs000101_24aug25;
+%let db_in_15 = derv.lhs001301_24aug25;
 
 * create the variable death;
 data db_in_15;

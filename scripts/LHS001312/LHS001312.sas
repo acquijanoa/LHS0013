@@ -1,21 +1,21 @@
 %let homepath = <INSERT THE PATH TO THE ROOT FOLDER>;
-%let job = LHS000103;
+%let job = LHS001312;
 proc printto log = "&homepath./scripts/&job./&job._&sysdate..log" 
 			print = "&homepath./scripts/&job./&job._&sysdate..lst" new;
 run; 
 
 /*
-	Program name: LHS000103.sas	
+	Program name: LHS001312.sas	
 
 	Description: convert wide format imputed data 
-				to time-months format data
+				to time-months format data (DHS 2010 replication of LHS001303)
 
 	Version: SAS 9.4
 
-	Input:  ../data/derived/lhs000102_24aug25.sas7bdat
+	Input:  ../data/derived/lhs001311_24aug25.sas7bdat
 
-	Output: ../data/derived/lhs000103_24aug25.sas7bdat
-			../scripts/lhs000104/lhs000104_contents_24aug25.rtf
+	Output: ../data/derived/lhs001312_24aug25.sas7bdat
+			../scripts/LHS001312/LHS001312_contents_24aug25.rtf
 
 */
 libname raw "&homepath/data/raw" ACCESS=READONLY;
@@ -24,10 +24,10 @@ run;
 
 * define macro variables;
 %let db_out = derv.&job._&sysdate.; 
-%let db_in = derv.lhs000102_24aug25;
+%let db_in = derv.lhs001311_24aug25;
 
 * process dataset;
-data &db_out.(label = 'DHS 2015 - Derived Variables using child recode data (Person-month format)');
+data &db_out.(label = 'DHS 2010 - Derived Variables using child recode data (Person-month format)');
 	set &db_in.;
 			
 	* Creating the exposure by AGE;
