@@ -1,0 +1,179 @@
+dataset,variable,variable_label,category,count,percent,n_total
+COKR61FL.DTA,v024,Region,atlántica,4201,23.66,17756
+COKR61FL.DTA,v024,Region,territorios nacionales,3861,21.74,17756
+COKR61FL.DTA,v024,Region,central,3627,20.43,17756
+COKR61FL.DTA,v024,Region,oriental,2700,15.21,17756
+COKR61FL.DTA,v024,Region,pacífica,2406,13.55,17756
+COKR61FL.DTA,v024,Region,bogotá,961,5.41,17756
+COKR61FL.DTA,v025,Residence (urban/rural),urban,11326,63.79,17756
+COKR61FL.DTA,v025,Residence (urban/rural),rural,6430,36.21,17756
+COKR61FL.DTA,v106,Mother education level,secondary,9058,51.01,17756
+COKR61FL.DTA,v106,Mother education level,primary,5456,30.73,17756
+COKR61FL.DTA,v106,Mother education level,higher,2696,15.18,17756
+COKR61FL.DTA,v106,Mother education level,no education,546,3.08,17756
+COKR61FL.DTA,v130,Religion,Missing,17756,100.0,17756
+COKR61FL.DTA,v131,Ethnicity,other,12903,72.67,17756
+COKR61FL.DTA,v131,Ethnicity,native colombian,2660,14.98,17756
+COKR61FL.DTA,v131,Ethnicity,black/mulato/afro-colombian/afro-descendent,2035,11.46,17756
+COKR61FL.DTA,v131,Ethnicity,raizal from archipelago (san andres),146,0.82,17756
+COKR61FL.DTA,v131,Ethnicity,gypsy (rom),9,0.05,17756
+COKR61FL.DTA,v131,Ethnicity,palanquero from san basilio,3,0.02,17756
+COKR61FL.DTA,v190,Wealth index quintile,poorest,6567,36.98,17756
+COKR61FL.DTA,v190,Wealth index quintile,poorer,4681,26.36,17756
+COKR61FL.DTA,v190,Wealth index quintile,middle,3274,18.44,17756
+COKR61FL.DTA,v190,Wealth index quintile,richer,2031,11.44,17756
+COKR61FL.DTA,v190,Wealth index quintile,richest,1203,6.78,17756
+COKR61FL.DTA,v501,Mother marital status,living together,10332,58.19,17756
+COKR61FL.DTA,v501,Mother marital status,married,3049,17.17,17756
+COKR61FL.DTA,v501,Mother marital status,not living together,2512,14.15,17756
+COKR61FL.DTA,v501,Mother marital status,never married,1693,9.53,17756
+COKR61FL.DTA,v501,Mother marital status,widowed,144,0.81,17756
+COKR61FL.DTA,v501,Mother marital status,divorced,26,0.15,17756
+COKR61FL.DTA,v701,Partner education level,secondary,7646,43.06,17756
+COKR61FL.DTA,v701,Partner education level,primary,5496,30.95,17756
+COKR61FL.DTA,v701,Partner education level,higher,1931,10.88,17756
+COKR61FL.DTA,v701,Partner education level,Missing,1693,9.53,17756
+COKR61FL.DTA,v701,Partner education level,no education,718,4.04,17756
+COKR61FL.DTA,v701,Partner education level,don't know,272,1.53,17756
+COKR61FL.DTA,v705,Partner occupation,agric-self employed,4638,26.12,17756
+COKR61FL.DTA,v705,Partner occupation,services,3841,21.63,17756
+COKR61FL.DTA,v705,Partner occupation,skilled manual,2881,16.23,17756
+COKR61FL.DTA,v705,Partner occupation,sales,1913,10.77,17756
+COKR61FL.DTA,v705,Partner occupation,Missing,1693,9.53,17756
+COKR61FL.DTA,v705,Partner occupation,"prof., tech., manag.",1109,6.25,17756
+COKR61FL.DTA,v705,Partner occupation,unskilled manual,878,4.94,17756
+COKR61FL.DTA,v705,Partner occupation,clerical,712,4.01,17756
+COKR61FL.DTA,v705,Partner occupation,don't know,91,0.51,17756
+COKR61FL.DTA,v714,Mother currently working,no,9679,54.51,17756
+COKR61FL.DTA,v714,Mother currently working,yes,8077,45.49,17756
+COKR61FL.DTA,v717,Mother occupation,services,6933,39.05,17756
+COKR61FL.DTA,v717,Mother occupation,sales,3848,21.67,17756
+COKR61FL.DTA,v717,Mother occupation,not working,2764,15.57,17756
+COKR61FL.DTA,v717,Mother occupation,agric-self employed,1465,8.25,17756
+COKR61FL.DTA,v717,Mother occupation,clerical,1082,6.09,17756
+COKR61FL.DTA,v717,Mother occupation,"prof., tech., manag.",929,5.23,17756
+COKR61FL.DTA,v717,Mother occupation,skilled manual,554,3.12,17756
+COKR61FL.DTA,v717,Mother occupation,unskilled manual,180,1.01,17756
+COKR61FL.DTA,v717,Mother occupation,don't know,1,0.01,17756
+COKR61FL.DTA,v729,Mother earnings type,incomplete secondary,6914,38.94,17756
+COKR61FL.DTA,v729,Mother earnings type,incomplete primary,2790,15.71,17756
+COKR61FL.DTA,v729,Mother earnings type,complete primary,2706,15.24,17756
+COKR61FL.DTA,v729,Mother earnings type,higher,1931,10.88,17756
+COKR61FL.DTA,v729,Mother earnings type,Missing,1693,9.53,17756
+COKR61FL.DTA,v729,Mother earnings type,complete secondary,732,4.12,17756
+COKR61FL.DTA,v729,Mother earnings type,no education,718,4.04,17756
+COKR61FL.DTA,v729,Mother earnings type,don't know,272,1.53,17756
+COKR61FL.DTA,v743a,Final say on own health care,respondent alone,13269,74.73,17756
+COKR61FL.DTA,v743a,Final say on own health care,respondent and husband/partner,1787,10.06,17756
+COKR61FL.DTA,v743a,Final say on own health care,husband/partner alone,1491,8.4,17756
+COKR61FL.DTA,v743a,Final say on own health care,someone else,922,5.19,17756
+COKR61FL.DTA,v743a,Final say on own health care,respondent and other person,253,1.42,17756
+COKR61FL.DTA,v743a,Final say on own health care,nobody,34,0.19,17756
+COKR61FL.DTA,v743b,Final say on large household purchases,respondent and husband/partner,5828,32.82,17756
+COKR61FL.DTA,v743b,Final say on large household purchases,respondent alone,4501,25.35,17756
+COKR61FL.DTA,v743b,Final say on large household purchases,husband/partner alone,3575,20.13,17756
+COKR61FL.DTA,v743b,Final say on large household purchases,someone else,2740,15.43,17756
+COKR61FL.DTA,v743b,Final say on large household purchases,respondent and other person,938,5.28,17756
+COKR61FL.DTA,v743b,Final say on large household purchases,nobody,174,0.98,17756
+COKR61FL.DTA,v743d,Final say on visits to family/relatives,respondent and husband/partner,6586,37.09,17756
+COKR61FL.DTA,v743d,Final say on visits to family/relatives,respondent alone,6396,36.02,17756
+COKR61FL.DTA,v743d,Final say on visits to family/relatives,husband/partner alone,2025,11.4,17756
+COKR61FL.DTA,v743d,Final say on visits to family/relatives,someone else,1163,6.55,17756
+COKR61FL.DTA,v743d,Final say on visits to family/relatives,respondent and other person,1132,6.38,17756
+COKR61FL.DTA,v743d,Final say on visits to family/relatives,nobody,454,2.56,17756
+COKR61FL.DTA,v744a,Beating justified if wife goes out without telling husband,no,17542,98.79,17756
+COKR61FL.DTA,v744a,Beating justified if wife goes out without telling husband,yes,166,0.93,17756
+COKR61FL.DTA,v744a,Beating justified if wife goes out without telling husband,don't know,48,0.27,17756
+COKR61FL.DTA,v744b,Beating justified if wife neglects children,no,16994,95.71,17756
+COKR61FL.DTA,v744b,Beating justified if wife neglects children,yes,718,4.04,17756
+COKR61FL.DTA,v744b,Beating justified if wife neglects children,don't know,44,0.25,17756
+COKR61FL.DTA,v744c,Beating justified if wife argues with husband,no,17525,98.7,17756
+COKR61FL.DTA,v744c,Beating justified if wife argues with husband,yes,190,1.07,17756
+COKR61FL.DTA,v744c,Beating justified if wife argues with husband,don't know,41,0.23,17756
+COKR61FL.DTA,v744d,Beating justified if wife refuses sex with husband,no,17611,99.18,17756
+COKR61FL.DTA,v744d,Beating justified if wife refuses sex with husband,yes,117,0.66,17756
+COKR61FL.DTA,v744d,Beating justified if wife refuses sex with husband,don't know,28,0.16,17756
+COKR61FL.DTA,v744e,Beating justified if wife burns food,no,17613,99.19,17756
+COKR61FL.DTA,v744e,Beating justified if wife burns food,yes,122,0.69,17756
+COKR61FL.DTA,v744e,Beating justified if wife burns food,don't know,21,0.12,17756
+COKR72FL.DTA,v024,Region,atlantica,3431,29.18,11759
+COKR72FL.DTA,v024,Region,central,2202,18.73,11759
+COKR72FL.DTA,v024,Region,orinoquia/amazonia,2156,18.33,11759
+COKR72FL.DTA,v024,Region,pacifica,1865,15.86,11759
+COKR72FL.DTA,v024,Region,oriental,1477,12.56,11759
+COKR72FL.DTA,v024,Region,bogota,628,5.34,11759
+COKR72FL.DTA,v025,Residence (urban/rural),urban,7980,67.86,11759
+COKR72FL.DTA,v025,Residence (urban/rural),rural,3779,32.14,11759
+COKR72FL.DTA,v106,Mother education level,secondary,5937,50.49,11759
+COKR72FL.DTA,v106,Mother education level,higher,3066,26.07,11759
+COKR72FL.DTA,v106,Mother education level,primary,2384,20.27,11759
+COKR72FL.DTA,v106,Mother education level,no education,372,3.16,11759
+COKR72FL.DTA,v130,Religion,Missing,11759,100.0,11759
+COKR72FL.DTA,v131,Ethnicity,none of the above,8514,72.4,11759
+COKR72FL.DTA,v131,Ethnicity,indigenous,1839,15.64,11759
+COKR72FL.DTA,v131,Ethnicity,black/mulato/afro-colombian/afro-descendant,1256,10.68,11759
+COKR72FL.DTA,v131,Ethnicity,raizal from archipelago (san andres),111,0.94,11759
+COKR72FL.DTA,v131,Ethnicity,palanquero from san basilio,29,0.25,11759
+COKR72FL.DTA,v131,Ethnicity,gypsy (rom),10,0.09,11759
+COKR72FL.DTA,v190,Wealth index quintile,poorest,4115,34.99,11759
+COKR72FL.DTA,v190,Wealth index quintile,poorer,3670,31.21,11759
+COKR72FL.DTA,v190,Wealth index quintile,middle,2156,18.33,11759
+COKR72FL.DTA,v190,Wealth index quintile,richer,1191,10.13,11759
+COKR72FL.DTA,v190,Wealth index quintile,richest,627,5.33,11759
+COKR72FL.DTA,v501,Mother marital status,living with partner,6964,59.22,11759
+COKR72FL.DTA,v501,Mother marital status,married,1880,15.99,11759
+COKR72FL.DTA,v501,Mother marital status,no longer living together/separated,1595,13.56,11759
+COKR72FL.DTA,v501,Mother marital status,never in union,1222,10.39,11759
+COKR72FL.DTA,v501,Mother marital status,widowed,73,0.62,11759
+COKR72FL.DTA,v501,Mother marital status,divorced,25,0.21,11759
+COKR72FL.DTA,v701,Partner education level,Missing,11759,100.0,11759
+COKR72FL.DTA,v705,Partner occupation,Missing,11759,100.0,11759
+COKR72FL.DTA,v714,Mother currently working,no,6073,51.65,11759
+COKR72FL.DTA,v714,Mother currently working,yes,5686,48.35,11759
+COKR72FL.DTA,v717,Mother occupation,services,4020,34.19,11759
+COKR72FL.DTA,v717,Mother occupation,sales,2640,22.45,11759
+COKR72FL.DTA,v717,Mother occupation,not working,1594,13.56,11759
+COKR72FL.DTA,v717,Mother occupation,agricultural - self employed,966,8.21,11759
+COKR72FL.DTA,v717,Mother occupation,professional/technical/managerial,953,8.1,11759
+COKR72FL.DTA,v717,Mother occupation,clerical,818,6.96,11759
+COKR72FL.DTA,v717,Mother occupation,unskilled manual,471,4.01,11759
+COKR72FL.DTA,v717,Mother occupation,skilled manual,297,2.53,11759
+COKR72FL.DTA,v729,Mother earnings type,Missing,11759,100.0,11759
+COKR72FL.DTA,v743a,Final say on own health care,respondent alone,8594,73.08,11759
+COKR72FL.DTA,v743a,Final say on own health care,respondent and husband/partner,1826,15.53,11759
+COKR72FL.DTA,v743a,Final say on own health care,husband/partner alone,671,5.71,11759
+COKR72FL.DTA,v743a,Final say on own health care,someone else,496,4.22,11759
+COKR72FL.DTA,v743a,Final say on own health care,respondent and other person,150,1.28,11759
+COKR72FL.DTA,v743a,Final say on own health care,no one,22,0.19,11759
+COKR72FL.DTA,v743b,Final say on large household purchases,respondent and husband/partner,4872,41.43,11759
+COKR72FL.DTA,v743b,Final say on large household purchases,respondent alone,3007,25.57,11759
+COKR72FL.DTA,v743b,Final say on large household purchases,someone else,1629,13.85,11759
+COKR72FL.DTA,v743b,Final say on large household purchases,husband/partner alone,1596,13.57,11759
+COKR72FL.DTA,v743b,Final say on large household purchases,respondent and other person,551,4.69,11759
+COKR72FL.DTA,v743b,Final say on large household purchases,no one,104,0.88,11759
+COKR72FL.DTA,v743d,Final say on visits to family/relatives,respondent and husband/partner,5228,44.46,11759
+COKR72FL.DTA,v743d,Final say on visits to family/relatives,respondent alone,4055,34.48,11759
+COKR72FL.DTA,v743d,Final say on visits to family/relatives,husband/partner alone,878,7.47,11759
+COKR72FL.DTA,v743d,Final say on visits to family/relatives,someone else,769,6.54,11759
+COKR72FL.DTA,v743d,Final say on visits to family/relatives,respondent and other person,565,4.8,11759
+COKR72FL.DTA,v743d,Final say on visits to family/relatives,no one,264,2.25,11759
+COKR72FL.DTA,v744a,Beating justified if wife goes out without telling husband,no,11293,96.04,11759
+COKR72FL.DTA,v744a,Beating justified if wife goes out without telling husband,Missing,235,2.0,11759
+COKR72FL.DTA,v744a,Beating justified if wife goes out without telling husband,yes,216,1.84,11759
+COKR72FL.DTA,v744a,Beating justified if wife goes out without telling husband,don't know,15,0.13,11759
+COKR72FL.DTA,v744b,Beating justified if wife neglects children,no,11038,93.87,11759
+COKR72FL.DTA,v744b,Beating justified if wife neglects children,yes,454,3.86,11759
+COKR72FL.DTA,v744b,Beating justified if wife neglects children,Missing,235,2.0,11759
+COKR72FL.DTA,v744b,Beating justified if wife neglects children,don't know,32,0.27,11759
+COKR72FL.DTA,v744c,Beating justified if wife argues with husband,no,11311,96.19,11759
+COKR72FL.DTA,v744c,Beating justified if wife argues with husband,Missing,235,2.0,11759
+COKR72FL.DTA,v744c,Beating justified if wife argues with husband,yes,192,1.63,11759
+COKR72FL.DTA,v744c,Beating justified if wife argues with husband,don't know,21,0.18,11759
+COKR72FL.DTA,v744d,Beating justified if wife refuses sex with husband,no,11353,96.55,11759
+COKR72FL.DTA,v744d,Beating justified if wife refuses sex with husband,Missing,235,2.0,11759
+COKR72FL.DTA,v744d,Beating justified if wife refuses sex with husband,yes,153,1.3,11759
+COKR72FL.DTA,v744d,Beating justified if wife refuses sex with husband,don't know,18,0.15,11759
+COKR72FL.DTA,v744e,Beating justified if wife burns food,no,11346,96.49,11759
+COKR72FL.DTA,v744e,Beating justified if wife burns food,Missing,235,2.0,11759
+COKR72FL.DTA,v744e,Beating justified if wife burns food,yes,156,1.33,11759
+COKR72FL.DTA,v744e,Beating justified if wife burns food,don't know,22,0.19,11759

@@ -1,0 +1,14 @@
+# Raw survey extracts and downloads (paths per README: data/raw/<dataset>)
+data/raw/*
+!data/raw/.gitkeep
+
+# Regenerated SAS analysis datasets
+data/derived/
+
+# Common statistical / extract formats if stored outside the paths above
+*.sas7bdat
+*.xpt
+*.sav
+*.zsav
+*.por
+*.dta
