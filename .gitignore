@@ -1,3 +1,5 @@
+.DS_Store
+
 # Raw survey extracts and downloads (paths per README: data/raw/<dataset>)
 data/raw/*
 !data/raw/.gitkeep
